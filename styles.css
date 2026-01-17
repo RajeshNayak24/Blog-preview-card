@@ -1,0 +1,84 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background-color: hsl(47, 88%, 63%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Figtree", sans-serif;
+}
+
+.card {
+    background-color: hsl(0, 0%, 100%);
+    width: 100%;
+    max-width: 370px;
+    border-radius: 10px;
+    padding: 20px;
+    border: 1px solid hsl(0, 0%, 7%);
+    box-shadow: 5px 5px 0px 2px hsl(0, 0%, 7%);
+}
+
+.header-logo {
+    height: 180px;
+    background: url("assets/images/illustration-article.svg") no-repeat;
+    background-size: 100% auto;
+    border-radius: 10px;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+
+.card-body strong {
+    width: fit-content;
+    padding: 5px 10px;
+    font-size: 14px;
+    border-radius: 5px;
+    background-color: hsl(47, 88%, 63%);
+}
+
+.card-body span {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.desc {
+    margin-top: 20px;
+}
+
+.desc h1 {
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.desc p {
+    font-size: 16px;
+    color: hsl(0, 0%, 42%);
+    margin-top: 20px;
+}
+
+.footer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.image-avatar {
+    width: 40px;
+    height: 40px;
+}
+
+.footer span {
+    font-size: 1rem;
+    font-weight: 700;
+}
